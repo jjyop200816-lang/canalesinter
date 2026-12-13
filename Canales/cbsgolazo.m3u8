@@ -1,4 +1,3 @@
 #EXTM3U
-#EXTINF:-1,cbsgolazo
+#EXT-X-STREAM-INF:BANDWIDTH=2000000
 https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8
-
